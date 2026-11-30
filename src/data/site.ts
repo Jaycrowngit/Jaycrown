@@ -9,7 +9,7 @@ export const site = {
     'John Adeoye (Jaycrown), Senior Software Engineer building full-stack, mobile, backend and AI-automation systems for fintech, e-commerce and SaaS teams worldwide.',
   location: 'Nigeria',
   timezone: 'Africa/Lagos',
-  email: 'johnayooluwaadeoye@gmail.com',
+  email: 'jaycrowntech@gmail.com.com',
   // International format, digits only (Nigeria +234, leading 0 dropped) — used for wa.me links
   whatsapp: '2348091190946',
   whatsappMessage: "Hi John, I found your portfolio and I'd like to talk about a project.",
