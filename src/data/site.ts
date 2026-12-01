@@ -2,11 +2,11 @@ export const site = {
   brand: 'Jaycrown',
   name: 'John Adeoye',
   title: 'Senior Software Engineer',
-  focus: ['Full-stack', 'Mobile', 'Backend', 'AI Automation'] as const,
+  focus: ['Full-stack Engineer', 'Mobile', 'Backend', 'AI Automation'] as const,
   tagline:
     'I design and ship production systems that hold up under real money and real users: payment rails, mobile apps, APIs and AI automations.',
   description:
-    'John Adeoye (Jaycrown), Senior Software Engineer building full-stack, mobile, backend and AI-automation systems for fintech, e-commerce and SaaS teams worldwide.',
+    'I m John Adeoye (Jaycrown), a Software Engineer and Product Builder focused on developing scalable web and mobile applications, fintech solutions, SaaS platforms and intelligent automation systems.',
   location: 'Nigeria',
   timezone: 'Africa/Lagos',
   email: 'jaycrowntech@gmail.com.com',
@@ -55,7 +55,7 @@ export const capabilities = [
 
 export const experience = [
   {
-    role: 'AI & Full-stack Developer',
+    role: 'Full-stack Developer',
     company: 'NCDF Group',
     period: 'Since TBD', // TODO: start year, e.g. 'Since 2024'
     points: [
